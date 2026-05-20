@@ -1,8 +1,8 @@
 *.vscode
 *.xyz
-*.csv
+#*.csv
 *.pt
-*.json
+#*.json
 *.pyc
 *.dat
 *.DS_Store
@@ -11,5 +11,5 @@ __pycache__/
 *.egg-info/
 *.npy
 figs/
-dataset_files/
-results/
+#dataset_files/
+#results/

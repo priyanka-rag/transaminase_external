@@ -1,6 +1,6 @@
 # transaminase
 
-This repository provides code for the paper "[placeholder]" and the associated Supplementary Information, which can be found at [placeholder]. 
+This repository provides code for the paper "A machine learning-based workflow for transaminase selection" and the associated Supplementary Information, which can be found at https://pubs.rsc.org/en/content/articlelanding/2026/sc/d6sc00852f. 
 
 _Code Author: Priyanka Raghavan_
 
@@ -11,11 +11,10 @@ After git cloning the repository, please run the following to build the environm
 ```
 conda env create -f environment.yml
 conda activate transaminase_env
-tar -xf dataset_files.tar.gz
 python setup.py develop
 ```
 
-This environment was tested on Ubuntu 20.04.5 with CUDA Version 11.7. It should take less than 10 minutes to solve.
+This environment was tested on Ubuntu 20.04.5. It should take less than 10 minutes to solve.
 
 ## Data
 
@@ -23,7 +22,7 @@ All datasets are contained within the `dataset_files` folder, with the subfolder
 
 1. `transaminase_dataset_dft_descriptors_boltzmann_final.csv`: contains the initial transaminase HTE dataset on 42 ketones
 2. `additional_cyclic_dataset_dft_descriptors_boltzmann_final.csv`: contains the held-out dataset of cyclic ketones used to validate the models built on the initial dataset
-3. `scaleup_ketones_dataset_dft_descriptors_boltzmann.csv`: contains the dataset of ketones used for the scale-up experiments
+3. `scaleup_ketones_dataset_dft_descriptors_boltzmann_final.csv`: contains the dataset of ketones used for the scale-up experiments
 
 ## General Notes and Disclaimer
 
